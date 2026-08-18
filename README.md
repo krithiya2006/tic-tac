@@ -1,2 +1,2 @@
-# tic-tac
+# Fun Game
 game
